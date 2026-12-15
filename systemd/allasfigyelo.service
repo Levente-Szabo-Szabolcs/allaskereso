@@ -1,0 +1,12 @@
+[Unit]
+Description=Állásfigyelő: egy kör
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/allasfigyelo
+# Indulás vagy felébredés után megvárja a hálózatot; hibája nem állítja le a futást
+ExecStartPre=-/usr/bin/nm-online -q -t 120
+ExecStart=%h/allasfigyelo/venv/bin/python -m allasfigyelo futtat
+TimeoutStartSec=15min
+UMask=0077
+NoNewPrivileges=true

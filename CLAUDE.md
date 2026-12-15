@@ -1,0 +1,17 @@
+# Állásfigyelő – szabályok
+- Python + SQLite, Ubuntu. Új függőség csak engedéllyel.
+- Tárolt hirdetésmezők: cím, cég, helyszín, közzététel_dátuma (a forrásból, lehet NULL), link, forrás. Más hirdetéstartalom nem tárolható.
+- Technikai mezők engedélyezettek: először_láttuk, utoljára_láttuk, futás-azonosító, státusz.
+- Lekérés csak olyan forrásból, amely a /etc/allasfigyelo/approved_sources.yaml fájlban szerepel. Ezt a fájlt SOHA ne szerkeszd, ne hozz létre, ne módosítsd a jogosultságát. Ha a forrás nincs benne, a script álljon le hibával.
+- Fejlesztés közben élő lekérés TILOS. Tesztekhez mentett mintafájlokat (fixture) használj.
+- Nincs bejelentkezés, süti, proxy, User-Agent hamisítás. Őszinte User-Agent, kapcsolati e-mail címmel. A robots.txt-t be kell tartani.
+- 403/429 után nincs automatikus újrapróbálkozás, a forrás "felfüggesztett" állapotba kerül.
+- Státuszok: "nem találtuk máshol" csak ha a feltételek teljesülnek (≥48 óra, lefedett feedablak, nagy portálokkal való összevetés), különben "nem ellenőrizhető".
+- A lefedettségi adat az adatbázis futásnapló tábláiból jön, nem a logfájlból.
+- Minden szakasz végén commit és rövid összefoglaló: mi változott, mit nem teszteltél.
+- Ütemezés: naponta kétszer (08:00, 18:30, Europe/Budapest). Heti összefoglaló címe: "kevésbé látható állások". Jobb esélyt nem ígérünk.
+- Napi egysoros összegzés a logban (OK/WARN/FAIL), részletek alatta. Hirdetésszöveg, süti, fejléc nem kerülhet a logba.
+- A 48 óra számítása: most − max(közzététel_dátuma, először_láttuk). Az első futás hirdetései "alapállapot", nem számítanak újnak.
+- A feltételek ellenőrzése 90 nap után lejár; lejárt forrásból nincs lekérés.
+- WARN kell, ha 200-as válasz mellett 0 hirdetés jön, vagy ha egy futás elmaradt.
+- A futás idempotens: ismételt futtatás nem hoz létre duplikált hirdetést vagy ellenőrzést.

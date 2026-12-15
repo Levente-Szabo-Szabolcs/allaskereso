@@ -1,0 +1,8 @@
+# kitalált minta
+sources:
+  - name: kis.example
+    url: https://kis.example/feed
+  - name: "portal1.example"
+    url: https://portal1.example/rss
+  - name: portal2.example
+    url: 'https://portal2.example/rss'

@@ -1,0 +1,9 @@
+[Unit]
+Description=Állásfigyelő: régi sorok törlése
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/allasfigyelo
+ExecStart=%h/allasfigyelo/venv/bin/python -m allasfigyelo takarit
+UMask=0077
+NoNewPrivileges=true

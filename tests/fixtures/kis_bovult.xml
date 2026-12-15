@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:job_listing="https://kis.example"><channel><title>Kitalált minta</title>
+<item><title>Raktárvezető</title><link>https://kis.example/allas/5</link><pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+<job_listing:company>Minta Kft.</job_listing:company><job_listing:location>Budapest</job_listing:location></item>
+<item><title>Raktáros</title><link>https://kis.example/allas/1</link><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+<job_listing:company>Minta Kft.</job_listing:company><job_listing:location>Budapest</job_listing:location></item>
+</channel></rss>

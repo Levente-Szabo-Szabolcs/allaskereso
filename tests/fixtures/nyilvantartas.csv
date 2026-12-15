@@ -1,0 +1,8 @@
+nev,kategoria,url_megadott,url_ellenorizve,feed_url,modszer,nagy_portal,robots_txt,feltetelek_url,feltetelek_olvasva,dontes,lejarat,megjegyzes
+kis.example,niche portál,https://kis.example,,https://kis.example/feed,rss,0,,,2026-12-01,engedélyezett,,kitalált
+portal1.example,nagy portál,https://portal1.example,,https://portal1.example/rss,,1,,,2026-12-02,engedélyezett,,kitalált
+idegen.example,fejvadász,https://idegen.example,,https://idegen.example/rss,rss,0,,,2026-12-01,engedélyezett,,nincs a listán
+var.example,fejvadász,https://var.example,,https://var.example/rss,rss,0,,,,ellenőrzendő,,
+http.example,fejvadász,http://http.example,,http://http.example/rss,rss,0,,,,engedélyezett,,
+datum.example,fejvadász,https://datum.example,,https://datum.example/rss,rss,0,,,2026.12.01,engedélyezett,,
+"Idéző ""Kft""",fejvadász,https://idezo.example,,https://idezo.example/rss,rss,0,,,,engedélyezett,,

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:job_listing="https://kis.example"><channel><title>Kitalált minta</title>
+<item><title>Raktáros</title><link>https://kis.example/allas/1?utm_source=rss</link><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+<dc:creator>Minta Személy</dc:creator><description>Hívja: 06 30 123 4567, minta.szemely@kis.example</description>
+<job_listing:company>Minta Kft.</job_listing:company><job_listing:location>Budapest</job_listing:location></item>
+<item><title>Targoncavezető</title><link>https://kis.example/allas/2</link><pubDate>Sat, 12 Dec 2026 20:00:00 +0000</pubDate>
+<job_listing:company>Példa Zrt.</job_listing:company><job_listing:location>Győr</job_listing:location></item>
+<item><title>Ügyvitelző</title><link>https://kis.example/allas/3</link><pubDate>Sun, 13 Dec 2026 18:05:00 +0000</pubDate>
+<job_listing:company>Tesztcég Kft.</job_listing:company><job_listing:location>Vác</job_listing:location></item>
+<item><title>Fuvarszervező</title><link>https://kis.example/allas/4</link><pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<job_listing:location>Budapest</job_listing:location></item>
+</channel></rss>

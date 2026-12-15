@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:job_listing="https://kis.example"><channel><title>Kitalált minta</title>
+<item><title>Ügyfélszolgálati munkatárs</title><link>https://portal2.example/allas/21</link><pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate></item>
+<item><title>Pénzügyi asszisztens</title><link>https://portal2.example/allas/22</link><pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate></item>
+</channel></rss>
